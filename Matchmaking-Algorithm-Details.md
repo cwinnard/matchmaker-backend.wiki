@@ -96,6 +96,7 @@ quizResults = [2, 3, 1, 0, 0, 1]
         3
       ]
     }
+6 + 3 + 4 + 0 + 6 + 3 = 22
 ```
 
 For the quiz taker described, this dog's total match score would be 22. That score would be compared to the match score of other available dogs, then the results will be returned to the front end with the highest match scoring dogs ordered first.
