@@ -47,9 +47,54 @@ When a new foster dog record is fetched from the PetFinder API, the MatchScorrer
       ],
       "timeCommitment": [
         3,
+        3, 
+        3
+      ]
+    }
+```
+Each attribute's value is an array. The indexes of each value line up with the index of the quiz taker's answer to that question. 
+
+## The MatchMaker
+For each attribute one value from the array will be selected, then each of those values will be added up to a single match score. 
+
+For Example:
+A quiz taker lives in an apartment ("housing" index 2), has no kids or pets ("kidsAndPets" index 3), has a moderately active lifestyle ("lifestyleActivity" index 1), wants a puppy ("age" index 0), wants a small dog ("size" index 0), and wants a moderate time commitment ("timeCommitment" index 1). The front end would post the results to the back end as an array with values [2, 3, 1, 0, 0, 1]. 
+
+To obtain the total match score for a dog, the value at each attribute from the dog's score grid will be added together. 
+```
+"scoreGrid": {
+      "housing": [
+        1,
+        1,
+        **6**
+      ],
+      "kidsPets": [
+        0,
         3,
+        0,
+        **3**
+      ],
+      "lifestyleActivity": [
+        2,
+        **4**,
+        4
+      ],
+      "age": [
+        **0**,
+        6,
+        2
+      ],
+      "size": [
+        **6**,
+        2,
+        0
+      ],
+      "timeCommitment": [
+        3,
+        **3**, 
         3
       ]
     }
 ```
 
+For the quiz taker described, this dog's total match score would be 22. That score would be compared to the match score of other available dogs, then the results will be returned to the front end with the highest match scoring dogs ordered first.
