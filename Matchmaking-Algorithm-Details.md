@@ -20,25 +20,25 @@ When a new foster dog record is fetched from the PetFinder API, the MatchScorrer
 ```
 "scoreGrid": {
       "housing": [
-        6,
-        6,
-        2
+        1,
+        1,
+        6
       ],
       "kidsPets": [
         0,
+        3,
         0,
-        0,
-        0
+        3
       ],
       "lifestyleActivity": [
-        0,
         2,
-        6
+        4,
+        4
       ],
       "age": [
-        12,
         0,
-        0
+        6,
+        2
       ],
       "size": [
         6,
@@ -46,9 +46,9 @@ When a new foster dog record is fetched from the PetFinder API, the MatchScorrer
         0
       ],
       "timeCommitment": [
-        0,
-        0,
-        6
+        3,
+        3,
+        3
       ]
     }
 ```
