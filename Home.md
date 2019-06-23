@@ -1,1 +1,1 @@
-Welcome to the matchmaker-backend wiki!
+## [Get Started](https://github.com/cwinnard/matchmaker-backend/wiki/Get-Started)
