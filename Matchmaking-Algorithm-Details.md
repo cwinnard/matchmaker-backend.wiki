@@ -62,6 +62,7 @@ A quiz taker lives in an apartment ("housing" index 2), has no kids or pets ("ki
 
 To obtain the total match score for a dog, the value at each attribute from the dog's score grid will be added together. 
 ```
+quizResults = [2, 3, 1, 0, 0, 1]
 "scoreGrid": {
       "housing": [
         1,
