@@ -8,7 +8,7 @@ The goal of this project is to save pet lives by finding homes for animals that 
 A web app like the matchmaker would traditionally be monetized by building a user base and selling either premium features to those users or selling advertising targeted at those users. Web apps with this model tend to not be open source as then anyone could host the codebase on their server and realize those ad dollars. 
 
 The matchmaker cannot be monetized because it is expressly prohibited by the Terms of Service of the Petfinder API - the backbone data pipeline for the matchmaker.
-"User shall not use the Data Feed for any commercial purpose, including, without limitation, any sale of the Data Feed to any third parties or any sale of advertising around the Data Feed".
+**"User shall not use the Data Feed for any commercial purpose, including, without limitation, any sale of the Data Feed to any third parties or any sale of advertising around the Data Feed".**
 
 The lack of profit incentive allows development of the matchmaker app to be pure volunteerism and community engagement.
 
