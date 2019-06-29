@@ -13,4 +13,9 @@ The matchmaker cannot be monetized because it is expressly prohibited by the Ter
 The lack of profit incentive allows development of the matchmaker app to be pure volunteerism and community engagement.
 
 ### Foster a community
-People want to contribute
+People want to contribute. People also want to learn. Our goal in open sourcing the matchmaker app is to create a community in which both those wants can be met. There are not a lot of readily available ways to volunteer coding skills. Contributing to the matchmaker app should feel like volunteerism because that's exactly what is is - a way to spend your time helping others.
+
+In addition, an open source development community is a fantastic place to hone skills and learn new best practices. We hope that developers of all experience levels engage with the project and come out better devs on the other side.
+
+### Increase development speed
+Rescue pets need help and they need it right now. By opening up the development of the matchmaker app, we hope to accelerate the pace of getting rescue pets adopted.
